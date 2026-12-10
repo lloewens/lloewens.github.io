@@ -4,9 +4,9 @@ layout: page
 
 ## Publications 
 
-<a href = "https://doi.org/10.26509/frbc-wp-202617"><strong>CRE Development Potential and the Selection of Opportunity Zones</strong></a><br />
+<a href = "https://doi.org/10.1111/1540-6229.70083"><strong>CRE Development Potential and the Selection of Opportunity Zones</strong></a><br />
 <i> With <a href = "https://sites.google.com/view/davidglancy">David Glancy</a> and <a href="https://sites.google.com/site/robertkurtzman/">Robert J. Kurtzman</a></i><br />
-Forthcoming, Real Estate Economics<br />
+Real Estate Economics (2026)<br />
 
 <a href="https://doi.org/10.1016/j.jue.2026.103886"><strong>JUE Insight: Technological Innovation in Mortgage Underwriting and the Growth in Credit: 1985--2015</strong></a><br />
 <i>With <a href="https://www.bostonfed.org/people/bank/christopher-foote.aspx">Christopher L. Foote</a> and <a href="https://sites.google.com/view/willenresearch/home">Paul S. Willen</a></i><br />
